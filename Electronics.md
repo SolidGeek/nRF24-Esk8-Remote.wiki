@@ -1,0 +1,18 @@
+The second part of building the remote is to assemble and test the electronics. This is the hardest part, as it involves a lot of soldering and wiring, however, if you follow the schematics and take your time, it's quite an entertaining task. 
+
+The first thing to do is to make sure you got everything you need. Here is a list of all needed electronics:
+* Two Arduino Nano
+* Two nRF24 modules
+* One Hall Effect sensor (SS495A)
+* One OLED 128x32px display
+* One LiPo battery (3,7V 400mAh)
+* One boost converter (3V to 5V)
+* One LiPo charger
+* One tactile push button (12mm)
+* A small switch
+* One USB-C connector
+* Two 3mm LED (different colors)
+* Some electrolytic capacitors (47-220 uF)
+* Some resistors (1-47 kOhm)
+* Some good wire (26-30 AWG)
+
