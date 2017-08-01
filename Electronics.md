@@ -18,7 +18,9 @@ The first thing to do is to make sure you got everything you need. Here is a lis
 
 ## Part 1: Power management
 
-In the bottom half of the remote, there is room for a 25x35mm LiPo battery, a charger and boost converter. This is the first that needs to be assembled  
+In the bottom half of the remote, there is room for a 25x35mm LiPo battery, a charger and boost converter. This is the first that needs to be assembled. I recommend assembling this outside the remote, as a hot soldering iron easily can melt your remote enclosure!
+
+
 
 ## Part 2: Bottom shell wiring 
 
