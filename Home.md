@@ -2,11 +2,11 @@ Welcome to the nRF24-Esk8-Remote wiki!
 
 The construction of the remote can be divided into three different processes.
 
-1. Enclosure and mechanical parts
+1. Enclosure and inner mechanism
 2. Electronics
 3. Software
 
-## Enclosure and mechanical parts
+## Enclosure and inner mechanism
 
 The remote enclosure and inner mechanism consist of five different 3D-printed parts, a few bolts, and a spring. All 3D-printable parts for the remote can be found on [Thingiverse](https://www.thingiverse.com/thing:2454391). 
 
