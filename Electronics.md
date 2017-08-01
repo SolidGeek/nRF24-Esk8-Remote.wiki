@@ -16,7 +16,9 @@ The first thing to do is to make sure you got everything you need. Here is a lis
 * Some resistors (1-47 kOhm)
 * Some good wire (silicone wire 26-30 AWG)
 
-## Part 1: Battery electronics
+## Part 1: Power management
+
+In the bottom half of the remote, there is room for a 25x35mm LiPo battery, a charger and boost converter. This is the first that needs to be assembled  
 
 ## Part 2: Bottom shell wiring 
 
