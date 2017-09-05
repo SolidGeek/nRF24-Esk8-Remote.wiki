@@ -1,5 +1,7 @@
 Welcome to the nRF24-Esk8-Remote wiki!
 
+To build the remote you will need basic skills with a soldering iron, a good understanding of electronics and a little patience. The remote has shown to be very reliable, however, I can't guarantee that it works for you. Good luck!
+
 The construction of the remote can be divided into three different processes.
 
 1. Enclosure and inner mechanism
@@ -18,7 +20,7 @@ A list of all items needed to build the remote can be found here https://goo.gl/
 
 ## Software
 
-All software to the remote is ready to use and easy to install by using the Arduino IDE. 
+All software to the remote is ready to use and easy to install by using the Arduino IDE. You will need a USB cable to do so (either a micro USB or a mini USB depending on your Arduino Nano).
 
 
 
