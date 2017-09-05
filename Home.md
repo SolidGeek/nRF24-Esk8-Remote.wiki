@@ -2,11 +2,12 @@ Welcome to the nRF24-Esk8-Remote wiki!
 
 To build the remote you will need basic skills with a soldering iron, a good understanding of electronics and a little patience. The remote has shown to be very reliable, however, I can't guarantee that it works for you. Good luck!
 
-The construction of the remote can be divided into three different processes.
+The construction of the remote can be divided into four different stages.
 
 1. Enclosure and inner mechanism
 2. Electronics
 3. Software
+4. Final assembly
 
 ## Enclosure and inner mechanism
 
