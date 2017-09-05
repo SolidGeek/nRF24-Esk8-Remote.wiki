@@ -9,7 +9,7 @@ The first thing to do is to make sure you got everything you need. Here is a lis
 * One boost converter (3V to 5V)
 * One LiPo charger
 * One tactile push button (12mm)
-* A small switch
+* A small switch (a micro switch is ideal)
 * One USB-C connector
 * Two 3mm LED (different colors)
 * Some electrolytic capacitors (47-220 uF)
