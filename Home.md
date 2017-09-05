@@ -12,7 +12,7 @@ The remote enclosure and inner mechanism consist of five different 3D-printed pa
 
 ## Electronics
 
-The main electronics of the remote are an Arduino Nano, a nRF24 transmitter, and a Hall Effect sensor. The electronics are powered by a lithium polymer battery with a nominal voltage of 3,7V and a capacity of 400mAh. To charge the battery and boost the voltage to 5V, two separated boards are used, however, a complete solution like [this](https://www.aliexpress.com/item/2-in-1-Boost-Charger-Module-DC-DC-Step-Up-Converter-DC-2-5V-3V-3/32690709065.html) would be more ideal.
+The main electronics of the remote are an Arduino Nano, a nRF24 transmitter, and a Hall Effect sensor. The electronics are powered by a lithium polymer battery with a nominal voltage of 3,7V and a capacity of 400mAh. To charge the battery and boost the voltage to 5V, two separated boards are used.
 
 A list of all items needed to build the remote can be found here https://goo.gl/EXNYyZ
 
